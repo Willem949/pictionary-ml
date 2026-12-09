@@ -1,0 +1,10 @@
+airplane
+apple
+banana
+pizza
+chair
+door
+ladder
+clock
+flower
+guitar
